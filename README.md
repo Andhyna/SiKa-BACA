@@ -119,8 +119,8 @@ php artisan serve
 
 | Peran   | Email                | Kata sandi |
 | ------- | -------------------- | ---------- |
-| Admin   | `admin@example.com`   | `password` |
-| Petugas | `petugas@example.com` | `password` |
+| Admin   | `admin@example.com`   | `password123` |
+| Petugas | `petugas@example.com` | `password123` |
 
 > Akun ini hanya untuk pengembangan dan pengujian lokal. Ganti kata sandi sebelum aplikasi dipakai di lingkungan produksi.
 
@@ -132,5 +132,5 @@ Setiap fitur dikerjakan pada branch terpisah (`feature/database`, `feature/auth`
 
 | Anggota                                                          | Peran                                                         |
 | ---------------------------------------------------------------- | ------------------------------------------------------------- |
-| Darrel ([@Andhyna](https://github.com/Andhyna))                  | Skema database, relasi model, autentikasi awal; pengujian keamanan rute (`403 Forbidden`), penguncian stok (`lockForUpdate`), proteksi penghapusan histori transaksi, dan pengaturan zona waktu WIB |
+| Demas Darrel Putra Andhyna ([@Andhyna](https://github.com/Andhyna))                  | Skema database, relasi model, autentikasi awal; pengujian keamanan rute (`403 Forbidden`), penguncian stok (`lockForUpdate`), proteksi penghapusan histori transaksi, dan pengaturan zona waktu WIB |
 | Vicky Adam Pamungkas ([@VickyAdamPamungkas](https://github.com/VickyAdamPamungkas)) | Modul MVC, optimasi query, RBAC, rebranding, dokumentasi |
